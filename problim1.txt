@@ -1,0 +1,45 @@
+Algorithm Sum_Distinct
+
+Variables
+A[4] ← [3,1,7,9]
+B[5] ← [2,4,1,9,3]
+i, j : integer
+found : boolean
+sum ← 0
+
+Begin
+
+// elements of A not in B
+For i ← 0 to 3 do
+   found ← false
+
+   For j ← 0 to 4 do
+      If A[i] = B[j] then
+         found ← true
+      EndIf
+   EndFor
+
+   If found = false then
+      sum ← sum + A[i]
+   EndIf
+EndFor
+
+
+// elements of B not in A
+For i ← 0 to 4 do
+   found ← false
+
+   For j ← 0 to 3 do
+      If B[i] = A[j] then
+         found ← true
+      EndIf
+   EndFor
+
+   If found = false then
+      sum ← sum + B[i]
+   EndIf
+EndFor
+
+Display "Sum =", sum
+
+End

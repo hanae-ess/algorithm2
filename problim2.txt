@@ -1,0 +1,9 @@
+Procedure dot_product(v1[], v2[], n, ps)
+
+ps ← 0
+
+For i ← 0 to n-1 do
+   ps ← ps + v1[i] * v2[i]
+EndFor
+
+EndProcedure
